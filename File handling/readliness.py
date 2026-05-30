@@ -1,0 +1,8 @@
+s=open("thanks.txt","r")
+#print(s.read())
+#d=s.read(5)
+#d=s.readline()
+d=s.readlines()
+#d=s.readlines(6)
+print(d)
+print("Thank You!!!")

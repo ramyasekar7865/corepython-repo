@@ -1,0 +1,30 @@
+list=[0,1,2,3,4,5,6,7,1]
+list2=['apple','orange','mango','grapes']
+##### first Method and then print
+#1.append(x)
+list.append(10)
+print(list)
+#2.insert(i,x)#add
+list.insert(1,101)
+print(list)
+#3.extend#merge
+list.extend([7,8])
+print(list)
+#4.remove(x)
+list.remove(101)
+print(list)
+#5.pop(i)index last element alone
+x=list.pop()
+print(x)
+#6.clear
+list.clear()
+print(list)
+#7.sort
+list2.sort()
+print(list2)
+#8.reverse
+list2.reverse()
+print(list2)
+#9.copy
+z=list2.copy()
+print(z)
